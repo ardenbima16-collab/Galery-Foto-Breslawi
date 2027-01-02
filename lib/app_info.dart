@@ -1,1 +1,1 @@
-const appTitle = 'Galeri Foto Breslawi';
+const appTitle = 'Galeri Foto Haikal';
